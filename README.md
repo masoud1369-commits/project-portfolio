@@ -6,6 +6,15 @@ I build the tools editors, support teams and field staff use to get work done. M
 
 [Shasta CMS](#shasta-cms) · [PHP projects](#php-projects) · [Full-stack applications](#full-stack-applications) · [How I ship](#how-i-ship)
 
+## Interactive demos
+
+Each case study includes a downloadable browser demo, a technical walkthrough and screenshots of the demo with fictional data.
+
+- [Shasta CMS](https://github.com/masoud1369-commits/shasta-cms) · Edit one product and preview the company catalog.
+- [Datak analytics](https://github.com/masoud1369-commits/datak-campaign-analytics) · Switch landing pages without losing visit history.
+- [Rasad media monitor](https://github.com/masoud1369-commits/rasad-media-monitor) · Trace a weekly change back to individual headlines.
+- [Fiber field operations](https://github.com/masoud1369-commits/fiber-field-operations) · Record repeat visits without double-counting buildings.
+
 ## Shasta CMS
 
 **Custom content management on WordPress** · PHP · Elementor · JavaScript
