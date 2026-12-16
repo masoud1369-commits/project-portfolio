@@ -1,2 +1,65 @@
-# project-portfolio
-Software engineering case studies: Shasta CMS, PHP, WooCommerce, React and Django. English and Persian.
+# Masoud Moeini · Engineering portfolio
+
+**Full-stack developer specializing in PHP** &nbsp; / &nbsp; Tehran, Iran &nbsp; / &nbsp; [فارسی](README.fa.md)
+
+I build the tools editors, support teams and field staff use to get work done. My focus is PHP application design, custom WordPress content models and WooCommerce. I also build data-heavy applications with Django and React.
+
+[Shasta CMS](#shasta-cms) · [PHP projects](#php-projects) · [Full-stack applications](#full-stack-applications) · [How I ship](#how-i-ship)
+
+## Shasta CMS
+
+**Custom content management on WordPress** · PHP · Elementor · JavaScript
+
+A product at a large holding company has several identities. A visitor might know the manufacturer, recognize the holding company or simply want to see what is made in a particular province. An editor should be able to maintain one product record for all of those routes.
+
+I built the PHP modules that connect the editorial tools to the public catalog. I used a custom post type for products, with revisions and featured images, and four hierarchical taxonomies: **product group, company, holding and province**. Company details live alongside the company term. That decision lets editors update shared information without rewriting individual product descriptions.
+
+```mermaid
+flowchart LR
+    Editor[Editorial team] --> Form[Product editor]
+    Form --> Product[Product record]
+    Form --> Terms[Four taxonomies]
+    Product --> View[PHP rendering layer]
+    Terms --> View
+    View --> Catalog[Product catalog]
+    View --> Directory[Company directory]
+```
+
+| Component | Engineering decision |
+| --- | --- |
+| Product editor | Verify editing permissions and form origin, ignore autosaves and revisions, validate terms, and normalize text and URLs before saving. |
+| Catalog and directory | Keep the data model separate from view settings. Render the catalog through a shortcode or an Elementor widget. |
+| Holding pages | Build editable company directories and reusable page shells so content owners can adjust the layout. |
+| Interactive map | Separate province data from rendering and expose visual controls in the page editor. |
+| Organization chart | Separate profile controls from layout and chart interactions. |
+| Homepage | Compose navigation, sliders, market ticker and strategic-product widgets. A second homepage design was tested on staging. |
+
+## PHP projects
+
+| Project | A concrete problem I worked on |
+| --- | --- |
+| **Persian WooCommerce toolkit** | Keep a Jalali delivery date and time slot consistent from checkout to the saved order. Handle classic checkout and block field registration separately. |
+| **Storefront and customer portal** | Connect editable product layouts to customer orders, favorites, coupons and installment options. |
+| **Datak customer assistant** | Use cached service information and a bounded conversation history in a WordPress REST integration. Resume sessions and handle duplicate submissions. |
+| **Campaign analytics** | Preserve historical visits when a campaign changes its tracked page. Export summaries and individual records to a workbook. |
+| **Registration and quiz platform** | Share configurable registration fields across activities, normalize Persian digits and preserve retryable validation errors. |
+| **Video feed integration** | Keep the last successful video listing available when the upstream feed is temporarily unavailable. |
+| **Form and calendar extensions** | Maintain Persian date inputs across page-builder edits and apply submission limits on the server. |
+
+## Full-stack applications
+
+**Rasad · Django, React, TypeScript.** Analysts can trace a news event across publishers, refine keyword matching, investigate a rise or fall in coverage and export the selected evidence.
+
+**Fiber field operations · Python, JavaScript, MapLibre.** A building connects map geometry to visit history, follow-ups and orders. Managers edit territories and review daily activity. Representatives see the information relevant to their work.
+
+**RizHesab · Node.js, JavaScript.** A local personal ledger combines bank imports with manual entries. Monthly spending avoids double counting and supports drill-down to individual transactions.
+
+**Operations and BI · Django, Streamlit, Pandas, SQL.** A support desk routes tickets between departments. A separate reporting application turns sales data into management views.
+
+**Interactive corporate sites · Three.js, WebGL.** I developed a series of TPICO design concepts exploring interactive navigation, company discovery and motion on the web.
+
+## How I ship
+
+I test the workflow at both ends: what a person sees in the browser and what is actually saved. For example, a delivery date appearing in checkout is only half the check. I also verify that the order carries the chosen value. For production changes I work through staging, scoped releases and a recovery plan.
+
+Client implementations and operational data remain private.
