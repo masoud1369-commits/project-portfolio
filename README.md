@@ -1,10 +1,23 @@
 # Masoud Moeini · Engineering portfolio
 
-**Full-stack developer specializing in PHP** &nbsp; / &nbsp; Tehran, Iran &nbsp; / &nbsp; [فارسی](README.fa.md)
+[فارسی](README.fa.md)
 
-I build the tools editors, support teams and field staff use to get work done. My focus is PHP application design, custom WordPress content models and WooCommerce. I also build data-heavy applications with Django and React.
+I built the entire [Shasta corporate website](https://ssic.ir/), including its product catalog, company directory and interactive map. My current work is on a different kind of search: how much of a company's knowledge should an AI assistant read to answer one question?
 
-[Shasta CMS](#shasta-cms) · [PHP projects](#php-projects) · [Full-stack applications](#full-stack-applications) · [How I ship](#how-i-ship)
+**Day to day:** PHP, JavaScript, Python, SQL · WordPress, Django, React  
+**Also worked with:** ASP.NET · Some hands-on experience with C
+
+### AI and retrieval
+
+**Internal RAG system** · I built the component that indexes company information as vectors and controls token use. I’m working on the retrieval step: selecting passages that answer the question while keeping the model input within budget. The index and company data are private.
+
+**[Datak customer assistant](https://datak.ir/)** · In my WordPress REST implementation, the assistant draws on two sources: current service information and relevant excerpts from a reference file. I kept archived prices separate from current offers. The request takes at most six recent messages, up to 700 characters each, and reserves a separate limit of 700 tokens for the reply.
+
+### Web applications
+
+**[Datak game club](https://datak.ir/game_club/)** · I built a shared registration flow for multiple activities. A phone number entered with Persian digits is normalized before validation. If the form fails, the player can correct the field and retry without starting over.
+
+**[Shasta catalog](https://github.com/masoud1369-commits/shasta-cms)** · Try renaming a company in [the PHP example](https://github.com/masoud1369-commits/shasta-cms/blob/HEAD/demo.php). Two product cards change because both refer to the company by ID. On the website, the directory, map and catalog are separate views editors can manage in Elementor.
 
 ## Interactive demos
 
