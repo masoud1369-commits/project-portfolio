@@ -2,20 +2,37 @@
 
 [فارسی](README.fa.md)
 
-I built the entire [Shasta corporate website](https://ssic.ir/), including its product catalog, company directory and interactive map. My current work is on a different kind of search: how much of a company's knowledge should an AI assistant read to answer one question?
+I designed and built [Datak](https://datak.ir/) and [Shasta](https://ssic.ir/) end to end. At Datak I built the site and its features, including the customer assistant, campaign reporting and two browser games. At Shasta I built the corporate site, company directory, product catalog and interactive map.
+
+### Two games, two different clocks
+
+I built [Datak Game Club](https://datak.ir/game_club/) with **JavaScript, PHP, WordPress REST API and MySQL**.
+
+- **Persian Word Finder** gives players ten words a day and six attempts per word. A double tap must not cost a guess. The server compares the submitted turn number with the stored guess count before accepting a move.
+- **Datak Trivia** is a timed quiz with one entry per month. Editors set the duration and question count. At the finish, players see correct, missed and unanswered questions alongside their rank.
+
+Both games share one player profile. I kept the daily word leaderboard separate from the monthly quiz results.
+
+### Maps and 3D interfaces
+
+**[Fiber field operations](https://fiber.datak.ir/)** · Python, JavaScript, MapLibre. I built the visit workflow around buildings. A second visit changes the pin and the visit history, but adds no new building to coverage. [Try the public demo with fictional records](https://github.com/masoud1369-commits/fiber-field-operations).
+
+**TPICO web design concept** · Three.js, WebGL. I modeled a capsule from cylinders and hemispheres, then tied its position and rotation to page scroll. I used the bounds of text blocks to mask the scene where it would compete with the copy.
+
+### Tools
 
 **Day to day:** PHP, JavaScript, Python, SQL · WordPress, Django, React  
 **Also worked with:** ASP.NET · Some hands-on experience with C
 
 ### AI and retrieval
 
+[Context Meter](https://github.com/masoud1369-commits/context-meter) · My open-source retrieval lab. Reduce the token budget to see which shorter passage replaces a longer match.
+
 **Internal RAG system** · I built the component that indexes company information as vectors and controls token use. I’m working on the retrieval step: selecting passages that answer the question while keeping the model input within budget. The index and company data are private.
 
 **[Datak customer assistant](https://datak.ir/)** · In my WordPress REST implementation, the assistant draws on two sources: current service information and relevant excerpts from a reference file. I kept archived prices separate from current offers. The request takes at most six recent messages, up to 700 characters each, and reserves a separate limit of 700 tokens for the reply.
 
-### Web applications
-
-**[Datak game club](https://datak.ir/game_club/)** · I built a shared registration flow for multiple activities. A phone number entered with Persian digits is normalized before validation. If the form fails, the player can correct the field and retry without starting over.
+### CMS
 
 **[Shasta catalog](https://github.com/masoud1369-commits/shasta-cms)** · Try renaming a company in [the PHP example](https://github.com/masoud1369-commits/shasta-cms/blob/HEAD/demo.php). Two product cards change because both refer to the company by ID. On the website, the directory, map and catalog are separate views editors can manage in Elementor.
 
@@ -64,7 +81,6 @@ flowchart LR
 | **Storefront and customer portal** | Connect editable product layouts to customer orders, favorites, coupons and installment options. |
 | **Datak customer assistant** | Use cached service information and a bounded conversation history in a WordPress REST integration. Resume sessions and handle duplicate submissions. |
 | **Campaign analytics** | Preserve historical visits when a campaign changes its tracked page. Export summaries and individual records to a workbook. |
-| **Registration and quiz platform** | Share configurable registration fields across activities, normalize Persian digits and preserve retryable validation errors. |
 | **Video feed integration** | Keep the last successful video listing available when the upstream feed is temporarily unavailable. |
 | **Form and calendar extensions** | Maintain Persian date inputs across page-builder edits and apply submission limits on the server. |
 
@@ -72,13 +88,9 @@ flowchart LR
 
 **Rasad · Django, React, TypeScript.** Analysts can trace a news event across publishers, refine keyword matching, investigate a rise or fall in coverage and export the selected evidence.
 
-**Fiber field operations · Python, JavaScript, MapLibre.** A building connects map geometry to visit history, follow-ups and orders. Managers edit territories and review daily activity. Representatives see the information relevant to their work.
-
 **RizHesab · Node.js, JavaScript.** A local personal ledger combines bank imports with manual entries. Monthly spending avoids double counting and supports drill-down to individual transactions.
 
 **Operations and BI · Django, Streamlit, Pandas, SQL.** A support desk routes tickets between departments. A separate reporting application turns sales data into management views.
-
-**Interactive corporate sites · Three.js, WebGL.** I developed a series of TPICO design concepts exploring interactive navigation, company discovery and motion on the web.
 
 ## How I ship
 
