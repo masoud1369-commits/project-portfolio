@@ -40,10 +40,10 @@ Both games share one player profile. I kept the daily word leaderboard separate 
 
 Each case study includes a downloadable browser demo, a technical walkthrough and screenshots of the demo with fictional data.
 
-- [Shasta CMS](https://github.com/masoud1369-commits/shasta-cms) · Edit one product and preview the company catalog.
-- [Datak analytics](https://github.com/masoud1369-commits/datak-campaign-analytics) · Switch landing pages without losing visit history.
-- [Rasad media monitor](https://github.com/masoud1369-commits/rasad-media-monitor) · Trace a weekly change back to individual headlines.
-- [Fiber field operations](https://github.com/masoud1369-commits/fiber-field-operations) · Record repeat visits without double-counting buildings.
+- [Shasta CMS](https://github.com/masoud1369-commits/shasta-cms) · Edit one product and preview the company catalog. [Live demo](https://masoud1369-commits.github.io/shasta-cms/)
+- [Datak analytics](https://github.com/masoud1369-commits/datak-campaign-analytics) · Switch landing pages without losing visit history. [Live demo](https://masoud1369-commits.github.io/datak-campaign-analytics/)
+- [Rasad media monitor](https://github.com/masoud1369-commits/rasad-media-monitor) · Trace a weekly change back to individual headlines. [Live demo](https://masoud1369-commits.github.io/rasad-media-monitor/)
+- [Fiber field operations](https://github.com/masoud1369-commits/fiber-field-operations) · Record repeat visits without double-counting buildings. [Live demo](https://masoud1369-commits.github.io/fiber-field-operations/)
 
 ## Shasta CMS
 
