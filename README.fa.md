@@ -40,10 +40,10 @@
 
 در هر مخزن، تصاویر دسکتاپ و موبایل دموی مستقل، نمودار معماری و کد قابل اجرا با داده‌های ساختگی را گذاشته‌ام.
 
-- [سامانهٔ مدیریت محتوای شستا](https://github.com/masoud1369-commits/shasta-cms/blob/HEAD/README.fa.md)؛ ویرایش محصول و پیش‌نمایش کارت
-- [تحلیل کمپین داتک](https://github.com/masoud1369-commits/datak-campaign-analytics/blob/HEAD/README.fa.md)؛ مقایسهٔ بازدید صفحه‌های فعلی و قبلی
-- [پایش رسانه‌ای رصد](https://github.com/masoud1369-commits/rasad-media-monitor/blob/HEAD/README.fa.md)؛ بررسی روندها و تیترهای مرتبط
-- [عملیات میدانی فیبر](https://github.com/masoud1369-commits/fiber-field-operations/blob/HEAD/README.fa.md)؛ مدیریت محدوده و سوابق مراجعه
+- [سامانهٔ مدیریت محتوای شستا](https://github.com/masoud1369-commits/shasta-cms/blob/HEAD/README.fa.md)؛ ویرایش محصول و پیش‌نمایش کارت · [دموی زنده](https://masoud1369-commits.github.io/shasta-cms/)
+- [تحلیل کمپین داتک](https://github.com/masoud1369-commits/datak-campaign-analytics/blob/HEAD/README.fa.md)؛ مقایسهٔ بازدید صفحه‌های فعلی و قبلی · [دموی زنده](https://masoud1369-commits.github.io/datak-campaign-analytics/)
+- [پایش رسانه‌ای رصد](https://github.com/masoud1369-commits/rasad-media-monitor/blob/HEAD/README.fa.md)؛ بررسی روندها و تیترهای مرتبط · [دموی زنده](https://masoud1369-commits.github.io/rasad-media-monitor/)
+- [عملیات میدانی فیبر](https://github.com/masoud1369-commits/fiber-field-operations/blob/HEAD/README.fa.md)؛ مدیریت محدوده و سوابق مراجعه · [دموی زنده](https://masoud1369-commits.github.io/fiber-field-operations/)
 
 ## سامانهٔ مدیریت محتوای شستا
 
