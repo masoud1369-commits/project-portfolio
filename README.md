@@ -26,6 +26,8 @@ Both games share one player profile. I kept the daily word leaderboard separate 
 
 ### AI and retrieval
 
+**[Avakav](https://github.com/masoud1369-commits/avakav)** · React, TypeScript, Python and FastAPI. I built a prototype that transcribes Persian calls locally. Reviewers can correct the speaker or wording and jump from a mark to the exact sentence. When a policy is missing, they can leave the advice unverified without counting it as a mistake.
+
 [Context Meter](https://github.com/masoud1369-commits/context-meter) · My open-source retrieval lab. Reduce the token budget to see which shorter passage replaces a longer match.
 
 **Internal RAG system** · I built the component that indexes company information as vectors and controls token use. I’m working on the retrieval step: selecting passages that answer the question while keeping the model input within budget. The index and company data are private.
@@ -40,6 +42,7 @@ Both games share one player profile. I kept the daily word leaderboard separate 
 
 Each case study includes a downloadable browser demo, a technical walkthrough and screenshots of the demo with fictional data.
 
+- [Avakav](https://github.com/masoud1369-commits/avakav) · Hear the line behind a support score and change the verdict. [Live demo](https://masoud1369-commits.github.io/avakav/#en)
 - [Shasta CMS](https://github.com/masoud1369-commits/shasta-cms) · Edit one product and preview the company catalog. [Live demo](https://masoud1369-commits.github.io/shasta-cms/)
 - [Datak analytics](https://github.com/masoud1369-commits/datak-campaign-analytics) · Switch landing pages without losing visit history. [Live demo](https://masoud1369-commits.github.io/datak-campaign-analytics/)
 - [Rasad media monitor](https://github.com/masoud1369-commits/rasad-media-monitor) · Trace a weekly change back to individual headlines. [Live demo](https://masoud1369-commits.github.io/rasad-media-monitor/)
